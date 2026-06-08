@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+---
+
+<!-- SPECKIT START -->
+Project constitution: `.specify/memory/constitution.md` (Finance Tracker v2 v1.0.0)
+
+Monorepo: `backend/` (.NET 8/9 Minimal APIs, EF Core, FluentValidation, JWT) +
+`frontend/` (React + TS + Vite, Zustand, RHF + Zod, Tailwind, shadcn/ui, Recharts).
+PostgreSQL via `docker-compose.yml`.
+
+Non-negotiables: JWT claims (id, email, currency); dual validation (Zod + FluentValidation);
+DTO-only API responses; physical installment records; bulk transaction POST; `.AsNoTracking()`
+on read queries; async + CancellationToken; Skeleton loading for tables/charts.
+
+For feature-specific context, read the current plan in `specs/[feature]/plan.md`.
+<!-- SPECKIT END -->
